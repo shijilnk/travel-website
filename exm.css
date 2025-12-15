@@ -1,0 +1,23 @@
+ * {
+   margin: 0;
+   padding: 0;
+   box-sizing: border-box;
+   padding: 0;
+   border: 0;
+   outline: 0;
+   list-style: none;}
+
+
+ body {
+   background-color: rgb(17, 12, 157);
+   height: 1400px;
+   width: 1400px}
+   .head{
+    height: 79px;
+    width: 100px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 700px;
+padding-left: 0%;
+   }

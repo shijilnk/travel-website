@@ -1,0 +1,213 @@
+* {
+
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    padding: 0;
+    border: 0;
+    outline: 0;
+    list-style: none;
+}
+
+.head {
+    height: 70px;
+    width: 100%;
+    background-color: rgb(255, 255, 255);
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 700px;
+    padding-left: 30px;
+}
+
+.ftwo {
+    display: flex;
+    flex-direction: row;
+    gap: 50px;
+    align-items: cente
+}
+
+.ftwo>button {
+    height: 30px;
+    width: 120px;
+    background-color: black;
+    color: white;
+    border-radius: 10px;
+    margin-right: 50px;
+}
+
+.shead {
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    text-align: center;
+    /* color: rgb(17, 11, 2); */
+    padding-left: 30px;
+    background-color: rgb(3, 3, 3);
+}
+
+
+dl {
+    /* background-color: black; */
+    padding-right: 30px;
+    display: flex;
+    gap: 30px
+}
+
+.button {
+    background-color: white;
+    color: rgb(2, 2, 2);
+    height: 30px;
+    width: 120px;
+    border-radius: 10px;
+    margin-right: 500p;
+}
+
+.mhead {
+    color: white;
+    text-align: center;
+    background-size: cover;
+    height: 1000px;
+    background-image: url(https://www.hdwallpapers.in/download/black_panther_is_sitting_in_car_background_4k_hd_black_panther-3840x2160.jpg);
+}
+
+.top {
+    display: flex;
+    flex-direction: row;
+}
+
+.iq {
+    padding-top: 70px;
+    padding-left: 50px;
+    background-color: black;
+    color: white;
+    height: 600px;
+    width: 800px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.image {
+    height: 600px;
+    background-color: black;
+    width: 800px;
+}
+
+.image>img {
+    height: 600px;
+}
+
+.lohead {
+    display: flex;
+    flex-direction: row;
+    background-image: url(https://i.pinimg.com/736x/44/57/09/4457090212fbb21c24f92ebe03d53eff.jpg);
+    background-size: 10000px;
+}
+
+.service {
+    padding-top: 70px;
+    padding-left: 80px;
+    /* background-image: url(https://i.pinimg.com/736x/44/57/09/4457090212fbb21c24f92ebe03d53eff.jpg); */
+    color: black;
+    width: 900px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.auto {
+    padding-top: 300px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.mohead {
+    display: flex;
+    flex-direction: row;
+    background-image: url(https://i.pinimg.com/736x/44/57/09/4457090212fbb21c24f92ebe03d53eff.jpg);
+    background-size: 10000000px;
+    background-color: #c2c6c1;
+}
+
+.real {
+    padding-left: 80px;
+    padding-top: 120px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.sohead {
+    display: flex;
+    flex-direction: row;
+    background-image: url(https://i.pinimg.com/736x/44/57/09/4457090212fbb21c24f92ebe03d53eff.jpg);
+    background-size: 10000000px;
+}
+
+.enabled {
+    padding-top: 120px;
+    padding-left: 80px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.nohead{
+    background-image: url(https://static.vecteezy.com/system/resources/previews/030/603/399/large_2x/robotic-arms-in-a-car-plant-at-line-factory-generative-ai-free-photo.jpeg);
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    overflow: hidden;
+    background-size: cover;
+}
+.box{
+    position: absolute;
+    top: 10%;
+    left: 5%;
+    width: 380px;
+    background-color: rgb(11, 11, 11);
+padding: 40px 30px;
+color: white;
+border-radius: 12px;
+z-index: 2;
+font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.pohead{
+    display: flex;
+    flex-direction: row;
+}
+.hub{
+    padding-top: 100px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.vohead{
+    display: flex;
+    flex-direction: row;
+    background-color: black;
+    color: white;
+}
+.industry{
+    padding-top: 100px;
+    padding-left: 400px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-weight: bolder;
+}
+.gohead{
+    display: flex;
+    flex-direction: row;
+    color: white;
+    background-color: black;
+}
+.career{
+    padding-top: 100px;
+    padding-left: 300px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-weight: lighter;
+}
+.electric{
+    padding-top: 100px;
+    padding-left: 100px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-weight: bolder;
+    width: 490px;
+    background-color: rgb(246, 243, 243);
+    color: rgb(3, 3, 3);
+    border-radius: 12px;
+    position: static;
+    top: 10%;
+    left: 5%;
+    height: 400px;
+    margin: 40px;
+}

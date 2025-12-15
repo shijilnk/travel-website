@@ -1,0 +1,113 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    padding: 0;
+    border: 0;
+    outline: 0;
+    list-style: none;
+}
+.head{
+    height: 70px;
+    width: 100%;
+    background-color: rgb(255, 255, 255);
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 700px;
+    padding-left: 30px;
+}
+.ftwo{
+    display: flex;
+    flex-direction: row;
+    gap: 50px;
+    align-items: center
+}
+.ftwo>button{
+    width: 130px;
+    background-color:black;
+    padding: 25px;
+    border-radius: 10px;
+    text-align: left;
+    color: white;
+}
+dl{
+    padding-right: 40px;
+    display: flex;
+    gap: 30px;
+}
+.cart{
+    display: flex;
+    flex-direction: row;
+    gap: 50px;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #e6e2d8;
+    height: 100px;
+}
+.bw{
+    background-size: cover;
+    background-image: url(https://cdn.mos.cms.futurecdn.net/sjwqxtUpUXR7PSmhNoLS2G.jpg);
+    height: 900px;
+    display:flex;
+    align-items: center;
+    justify-content: center;
+}
+.disc{
+    background-color: #f3eee7;
+    padding: 60px;
+    max-width: 700px;
+    border-radius: 6px;
+    text-align: center;
+}
+.disc h1{
+    font-size: 48px;
+    font-weight: 400;
+    margin-bottom: 25px;
+    color: #333;
+}
+.disc p{
+    font-size: 18px;
+    line-height: 1.5;
+    color: #444;
+    margin-bottom: 35px;
+}
+.bot{
+    padding: 14px;
+    background-color: #2b3b37;
+    border: none;
+    color: #fff;
+    font-size: 18px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.nw{
+    text-align: center;
+    font-size: 50PX;
+    color: #333;
+    margin-bottom: 40px;
+}
+.hm{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+.yoga{
+    width: 30%;
+    overflow: hidden;
+    border-radius: 10px;
+}
+.yoga>img{
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 10px;
+}
+.yoga>button{
+    width: 130px;
+    background-color:#333333;
+    padding: 25px;
+    border-radius: 10px;
+    text-align: left;
+    color: white;
+}

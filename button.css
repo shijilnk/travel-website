@@ -1,0 +1,41 @@
+* {
+
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    padding: 0;
+    border: 0;
+    outline: 0;
+    list-style: none;
+}
+
+ {
+    background-color: rgb(222, 86, 7);
+    height: 1400px;
+    width: 1400px;
+}
+
+.head {
+    height: 55px;
+    width: 110%;
+    backgroundbody-color: rgba(247, 243, 243, 0.892);
+    justify-content: space-between;
+    text-align: center;
+    align-items: center;
+    /* background-image: url(https://i.pinimg.com/736x/4b/42/29/4b4229c181c415f6a33aed33e666176d.jpg); */
+
+}
+dl {
+    padding-right: 30px;
+    display: flex;
+    gap: 30px
+}
+
+.focus {
+    text-align: left 60px;
+    background-image: url(https://memotessil.eu/wp-content/uploads/2020/07/878408-fashion-desktop-backgrounds-1920x1080-for-android-1536x864.jpg );
+    height: 1400px;
+    width:1800px ;
+    background-size: cover;
+    color: azure;
+}
